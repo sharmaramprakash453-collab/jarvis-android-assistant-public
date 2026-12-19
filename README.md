@@ -2,6 +2,8 @@
 
 A personal voice-assistant prototype with a browser app and a native Android app. The browser app is in `web/`; the Android Studio project is in the repository root.
 
+The public browser app is deployed at https://sharmaramprakash453-collab.github.io/jarvis-android-assistant-public/ . On Android Chrome, open the link and use the menu’s **Install app** or **Add to Home screen** option.
+
 ## Use in Android Chrome (private/local)
 
 The browser app needs a secure origin (`https://` or `localhost`) for microphone access. To run it privately on your Android phone:
