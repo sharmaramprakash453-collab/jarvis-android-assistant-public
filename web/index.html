@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#101523">
+    <meta name="description" content="A personal voice assistant for Android browsers">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Jarvis Assistant</title>
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <p class="eyebrow">PERSONAL ASSISTANT</p>
+        <h1>Jarvis</h1>
+        <p class="intro">Ask in Hindi or English. Try <span>“brightness kam karo”</span>.</p>
+      </header>
+
+      <section class="card" aria-label="Assistant">
+        <label for="question">Your message</label>
+        <textarea id="question" rows="3" placeholder="Speak or type a question"></textarea>
+        <div class="actions">
+          <button id="listen" class="secondary" type="button">🎙️ Listen</button>
+          <button id="send" type="button">Ask Jarvis</button>
+        </div>
+        <p id="status" role="status" aria-live="polite">Ready</p>
+        <div id="answer" class="answer" hidden></div>
+        <button id="stopSpeaking" class="link-button" type="button">Stop speaking</button>
+      </section>
+
+      <details class="card">
+        <summary>AI and voice settings</summary>
+        <div class="setting">
+          <label for="openAiKey">OpenAI API key</label>
+          <input id="openAiKey" type="password" autocomplete="off" placeholder="Paste your key for this session">
+          <small>Used in this browser tab only; it is not saved by this app.</small>
+        </div>
+        <div class="setting">
+          <label for="elevenLabsKey">ElevenLabs API key (optional)</label>
+          <input id="elevenLabsKey" type="password" autocomplete="off" placeholder="Paste your key for this session">
+          <small>Your key stays in this tab. The voice sample is uploaded only after you confirm.</small>
+        </div>
+        <div class="actions voice-actions">
+          <button id="recordVoice" class="secondary" type="button">Record voice sample</button>
+          <button id="createVoice" type="button" disabled>Create my voice</button>
+        </div>
+        <button id="forgetVoice" class="link-button" type="button" hidden>Forget saved voice ID</button>
+        <p id="voiceInfo" class="hint"></p>
+      </details>
+
+      <p class="notice">
+        Browser limits: Chrome cannot change Android’s system brightness or control other apps.
+        Use Quick Settings for brightness. Speech recognition may use your browser/device service.
+        Questions go to OpenAI; a voice sample goes to ElevenLabs only after you confirm.
+      </p>
+    </main>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

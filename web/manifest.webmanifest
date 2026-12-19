@@ -1,0 +1,17 @@
+{
+  "name": "Jarvis Personal Assistant",
+  "short_name": "Jarvis",
+  "description": "A personal voice assistant for Android browsers",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101523",
+  "theme_color": "#101523",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
